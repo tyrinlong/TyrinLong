@@ -1,4 +1,4 @@
-# Thrin Long
+# Tyrin Long
 Cybersecurity Student | Aspiring Penetration Tester | Frostburg State University
 
 ## About Me
